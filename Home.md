@@ -20,6 +20,5 @@ The website is a WordPress blog, we've added a couple of plugins, each with thei
 7. Navigate to the "Appearance > Widgets" section and delete any widgets from the _Sidebar_ widget area.
 8. Add a _CHAOS Search_ widget to the _Top_-widget area.
 9. Add a _CHAOS Object Multi Attributes_-widget on the _CHAOS Object - Main_ widget area and add markup appropriate when presenting a CHAOS object.
-10. Create a new page named ex. "Frontpage" and populate it with content for the frontpage, select this in under "Settings > Reading > Front page displays > A static page"
 
 This should be enough to get the basic DKA WordPress site up-and-running.
