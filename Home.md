@@ -13,3 +13,11 @@ The website is a WordPress blog, we've added a couple of plugins, each with thei
 4. Activate the _Dansk Kulturarv_ theme.
 5. Navigate to the "Appearance > Widgets" section and delete any widgets from the _Sidebar_ widget area.
 6. Add the _CHAOS Search_ widget to the _Top_ widget area.
+7. Create a new page named ex. "CHAOS Search Results" and make sure that the slug is "search" (for the .htaccess rewrite rules to work). Insert the `[chaosresults]` shortcode as the only content on this page.
+8. Navigate to the "Settings > CHAOS" to enter the options applicable:
+  * Service Path: http://api.chaos-systems.com/
+  * Client GUID: Generate a UUID (ex: 49e6c39f-35cc-4a22-b483-e2a7466b214d)
+  * Access Point GUID: C4C2B8DA-A980-11E1-814B-02CEA2621172 (for DKA material)
+  * Page for search results: Select the page you created in 7.
+
+This should be enough to get the basic DKA WordPress site up-and-running.
