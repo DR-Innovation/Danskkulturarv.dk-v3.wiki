@@ -11,3 +11,5 @@ The website is a WordPress blog, we've added a couple of plugins, each with thei
 2. Configure your web server (typically Apache) and database (typically MySQL) as you would for any other WordPress site.
 3. Now enable these plugins in sequence: _WordPress Chaos Client, WordPress Chaos Search, WordPress DKA Object_.
 4. Activate the _Dansk Kulturarv_ theme.
+5. Navigate to the "Appearance > Widgets" section and delete any widgets from the _Sidebar_ widget area.
+6. Add the _CHAOS Search_ widget to the _Top_ widget area.
