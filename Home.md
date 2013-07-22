@@ -21,6 +21,6 @@ The website is a WordPress blog, we've added a couple of plugins, each with thei
 8. Add a _CHAOS Search_ widget to the _Top_-widget area.
 9. Add a _CHAOS Object Multi Attributes_-widget on the _CHAOS Object - Main_ widget area and add markup appropriate when presenting a CHAOS object.
 
-Note: If you developing on the website debugging is a lot easier if you set the WP_DEBUG constant to true (line 81 of a standard wp-config.php file).
+Note: If you developing on the website debugging is a lot easier if you set the `WP_DEBUG` constant to `true` (line 81 of a standard wp-config.php file).
 
 This should be enough to get the basic DKA WordPress site up-and-running.
