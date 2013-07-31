@@ -13,7 +13,7 @@ The website is a WordPress blog, we've added a couple of plugins, each with thei
 4. Activate the _Dansk Kulturarv_ theme.
 5. Create a new page named ex. "CHAOS Search Results" and make sure that the slug is "search" for the .htaccess rewrite rules to work (if WordPress is not updating the slug - try in QuickEdit mode on the pages overview table). Insert the `[chaosresults]` shortcode as the only content on this page.
 6. Navigate to the "Settings > CHAOS" to enter the options applicable:
-  * Service Path: http://api.chaos-systems.com/
+  * Service Path: http://api.chaos-systems.com/v5/
   * Client GUID: Generate a UUID (ex: 49e6c39f-35cc-4a22-b483-e2a7466b214d)
   * Access Point GUID: C4C2B8DA-A980-11E1-814B-02CEA2621172 (for DKA material)
   * Page for search results: Select the page you created in 5.
