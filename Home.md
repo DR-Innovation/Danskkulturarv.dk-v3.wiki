@@ -11,7 +11,7 @@ The website is a WordPress blog, we've added a couple of plugins, each with thei
 2. Configure your web server (typically Apache) and database (typically MySQL) as you would for any other WordPress site.
 3. Now enable these plugins in sequence: _WordPress Chaos Client, WordPress Chaos Search, WordPress DKA Object_.
 4. Activate the _Dansk Kulturarv_ theme.
-5. Create a new page named ex. "CHAOS Search Results" and make sure that the slug is "search" for the .htaccess rewrite rules to work (if WordPress is not updating the slug - try in QuickEdit mode on the pages overview table). Insert the `[chaosresults]` shortcode as the only content on this page.
+5. Create a new page named ex. "CHAOS Search Results" and make sure that it gets a nice slug, such as "find". Insert the `[chaosresults]` shortcode as the only content on this page.
 6. Navigate to the "Settings > CHAOS" to enter the options applicable:
   * Service Path: http://api.danskkulturarv.dk/
   * Client GUID: Generate a UUID (ex: 49e6c39f-35cc-4a22-b483-e2a7466b214d)
