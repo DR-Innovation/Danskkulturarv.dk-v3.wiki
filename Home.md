@@ -12,7 +12,7 @@ The website is a WordPress blog, we've added a couple of plugins, each with thei
 3. Go to \<repository path\>/Danskkulturarv.dk-v3 and follow the WordPress installation guide
 4. When installed and logged in, enable these plugins in sequence: _WordPress Chaos Client, WordPress Chaos Search, WordPress DKA Object_. If some messages pop up, do what they say.
 5. Activate the _Dansk Kulturarv_ theme.
-6. Create a new page named ex. "CHAOS Search Results" and make sure that it gets a nice slug, such as "find". Insert the `[chaosresults]` shortcode as the only content on this page.
+6. Create a new page named ex. "CHAOS Search Results" and make sure that it gets a nice slug, such as "find". This page will now automatically show search results for a query.
 7. Navigate to the "Settings > CHAOS" to enter the options applicable:
   * Service Path: http://api.danskkulturarv.dk/
   * Client GUID: Generate a UUID (ex: 49e6c39f-35cc-4a22-b483-e2a7466b214d)
