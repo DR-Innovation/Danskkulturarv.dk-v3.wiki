@@ -2,7 +2,7 @@
 
 The website is a WordPress blog, we've added a couple of plugins, each with their own responsibilities:
 * **WordPress Chaos Client (wpchaosclient)**: This plugin defines a connection to the CHAOS web service, defines reusable classes and auxiliary functions and handles administrative UI for the dependent plugins.
-* **WordPress Chaos Search (wpchaos-search)**: This plugin defines functionality to perform a search in a CHAOS repository. It defines a widget to add a search field (named _CHAOS Search_) and a shortcode (named _chaosresults_) to display search results on a particular page.
+* **WordPress Chaos Search (wpchaos-search)**: This plugin defines functionality to perform a search in a CHAOS repository. It defines a widget to add a search field (named _CHAOS Search_) and a template to display search results on a particular page.
 * **WordPress DKA Object (wpdkaobject)**: This plugin defines anything specific to the danskkulturarv.dk which is not generally applicable in a CHAOS context. I.e. the mapping of metadata from the metadata XML to attributes callable when the view (i.e. templates) are rendered.
 
 # Setting up the website
@@ -33,7 +33,7 @@ The website is a WordPress blog, we've added a couple of plugins, each with thei
 11. Add a _CHAOS Search_ widget to the _Top_-widget area.
 12. Add a _CHAOS Object Multi Attributes_-widget on the _CHAOS Object - Main_ widget area and add markup appropriate when presenting a CHAOS object.
 
-Note: If you developing on the website debugging is a lot easier if you set the `WP_DEBUG` constant to `true` (line 81 of a standard wp-config.php file).
+Note: If you are developing on the website debugging is a lot easier if you set the `WP_DEBUG` constant to `true` (line 81 of a standard wp-config.php file).
 
 This should be enough to get the basic DKA WordPress site up-and-running.
 
@@ -43,4 +43,5 @@ This should be enough to get the basic DKA WordPress site up-and-running.
 3. In the "Custom Fields" metabox, add a key named "chaos_organization"
 4. For this key, the value should correspond to the organization found in the CHAOS object metadata. For our "DR" page it is "DR", but the page name and organization name is not necessarily the same.
 5. Note that a page can be mapped to several organizations; simply add more custom fields.
-6. Instead of the default root chosen for CHAOS object pages, pages for CHAOS objects with organization "DR" will now have the "DR" page as root.
+6. The page will now represent the specified CHAOS organizations, such that instead of the default root chosen for CHAOS object pages, pages for CHAOS objects with organization "DR" will now have the "DR" page as root.
+7. Additionally, created mappings will be present in the "Advanced search filter", such that it is possible to find CHAOS objects with given organizations.
