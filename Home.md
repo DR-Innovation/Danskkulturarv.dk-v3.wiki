@@ -13,24 +13,34 @@ The website is a WordPress blog, we've added a couple of plugins, each with thei
 4. When installed and logged in, enable these plugins in sequence: _WordPress Chaos Client, WordPress Chaos Search, WordPress DKA Object_. If some messages pop up, do what they say.
 5. Activate the _Dansk Kulturarv_ theme.
 6. Create a new page named ex. "CHAOS Search Results" and make sure that it gets a nice slug, such as "find". This page will now automatically show search results for a query.
-7. Navigate to the "Settings > CHAOS" to enter the options applicable:
+7. Create a new page named ex. "Default organization" and make sure that it gets a nice slug, such as "indhold". This page will act as a default root for all CHAOS object pages.
+8. Navigate to the "Settings > CHAOS" to enter the options applicable:
   * Service Path: http://api.danskkulturarv.dk/
   * Client GUID: Generate a UUID (ex: 49e6c39f-35cc-4a22-b483-e2a7466b214d)
   * Access Point GUID: C4C2B8DA-A980-11E1-814B-02CEA2621172 (for DKA material)
   * E-mail and password for authentication: You should have received these
-  * Page for search results: Select the page you created in 5.
+  * Page for search results: Select the page you created in 6.
   * Results per page: 20
   * JW Player API key: 9r2/s+Ej3IDVCn6ptHGTb4DQnL7vdqeEkwEWEE5ogw==
-8. Navigate to the "Settings > Google Analyticator" to enter the options applicable:
+  * Page for objects with an unknown organization: Select the page you created in 7.
+9. Navigate to the "Settings > Google Analyticator" to enter the options applicable:
   * Click the "Continue Without Authentication" button.
   * Google Analytics logging is: Enabled
   * Google Analytics UID: UA-26415779-1
   * Track all logged in WordPress users: No
   * Display Ad: No
-9. Navigate to the "Appearance > Widgets" section and delete any widgets from the _Sidebar_ widget area.
-10. Add a _CHAOS Search_ widget to the _Top_-widget area.
-11. Add a _CHAOS Object Multi Attributes_-widget on the _CHAOS Object - Main_ widget area and add markup appropriate when presenting a CHAOS object.
+10. Navigate to the "Appearance > Widgets" section and delete any widgets from the _Sidebar_ widget area.
+11. Add a _CHAOS Search_ widget to the _Top_-widget area.
+12. Add a _CHAOS Object Multi Attributes_-widget on the _CHAOS Object - Main_ widget area and add markup appropriate when presenting a CHAOS object.
 
 Note: If you developing on the website debugging is a lot easier if you set the `WP_DEBUG` constant to `true` (line 81 of a standard wp-config.php file).
 
 This should be enough to get the basic DKA WordPress site up-and-running.
+
+# Mapping pages to CHAOS organizations
+1. Create a page in the WordPress administration, e.g. "DR"
+2. Open Screen Settings in the upper right corner and enable "Custom Fields"
+3. In the "Custom Fields" metabox, add a key named "chaos_organization"
+4. For this key, the value should correspond to the organization found in the CHAOS object metadata. For our "DR" page it is "DR", but the page name and organization name is not necessarily the same.
+5. Note that a page can be mapped to several organizations; simply add more custom fields.
+6. Instead of the default root chosen for CHAOS object pages, pages for CHAOS objects with organization "DR" will now have the "DR" page as root.
