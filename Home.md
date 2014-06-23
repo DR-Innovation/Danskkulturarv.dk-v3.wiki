@@ -4,6 +4,8 @@ The website is a WordPress blog, we've added a couple of plugins, each with thei
 * **WordPress Chaos Client (wpchaosclient)**: This plugin defines a connection to the CHAOS web service, defines reusable classes and auxiliary functions and handles administrative UI for the dependent plugins.
 * **WordPress Chaos Search (wpchaos-search)**: This plugin defines functionality to perform a search in a CHAOS repository. It defines a widget to add a search field (named _CHAOS Search_) and a template to display search results on a particular page.
 * **WordPress DKA Object (wpdkaobject)**: This plugin defines anything specific to the danskkulturarv.dk which is not generally applicable in a CHAOS context. I.e. the mapping of metadata from the metadata XML to attributes callable when the view (i.e. templates) are rendered.
+* **WordPress Tags (wpdkatags)**: This plugin allow users to enter their own tags to each object.
+* **WordPress Collections (wpdkacollections)**: This plugin allow objects to be represented in collections. 
 
 # Setting up the website
 
@@ -45,3 +47,15 @@ This should be enough to get the basic DKA WordPress site up-and-running.
 5. Note that a page can be mapped to several organizations; simply add more custom fields.
 6. The page will now represent the specified CHAOS organizations, such that instead of the default root chosen for CHAOS object pages, pages for CHAOS objects with organization "DR" will now have the "DR" page as root.
 7. Additionally, created mappings will be present in the "Advanced search filter", such that it is possible to find CHAOS objects with given organizations.
+
+# Additional plugins
+There are several plugins to be installed with Danskkulturarv.dk-v3. All these are to be found in the plugins menu
+## Tags (WPDKATags)
+* When activating Tags it is possible to change the tag system to active, frozen or hidden. This is done in CHAOS Settings.
+* A menu name User tags is shown to manage user tags. It is here possible to change, report, allow or delete each tag.
+* User tags can be deactivated for only specific objects. Just click in to your object and click freeze in the user tags side menu for the object.
+
+## Collections (WPDKACollections)
+* Collections allow you to collect objects into a collection. When an object is in a collection it will show the other objects from the current collection on the object page.
+* A collection is created by searching for an object and then click at the top of the object, where there is a '+', on the search page. A modal is revealed and it is now possible to add the current object to an existing collection or to a new one.
+* By creating collections it is also possible for the user to search for collections.
