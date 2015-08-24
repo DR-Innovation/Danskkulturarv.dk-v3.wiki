@@ -10,7 +10,7 @@ The website is a WordPress blog, we've added a couple of plugins, each with thei
 # Setting up the website
 
 1. Initially you have to clone the repository onto your development machine or server.
-2. Configure your web server (typically Apache) and database (typically MySQL) as you would for any other WordPress site. If using Apache, rewrite_module should be enabled.
+2. Configure your web server (typically Apache) and database (typically MySQL) as you would for any other WordPress site. If using Apache, rewrite_module should be enabled. Note that the wpdkaprogramlistings plugin requires imagemagick (php), Ghostprint and Imagick to be installed on your server to work.
 3. Go to \<repository path\>/Danskkulturarv.dk-v3 and follow the WordPress installation guide
 4. When installed and logged in, enable these plugins in sequence: _WordPress Chaos Client, WordPress Chaos Search, WordPress DKA Object_. If some messages pop up, do what they say.
 5. Activate the _Dansk Kulturarv_ theme.
