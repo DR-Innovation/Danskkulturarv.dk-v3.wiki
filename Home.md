@@ -62,6 +62,7 @@ There are several plugins to be installed with Danskkulturarv.dk-v3. All these a
 
 ## Programguides (WPDKAprogramlistings)
 * Allows you to search for old programguides and design posters/postcards that can be saved as png/pdf.
+
 **API** 
 * Can be used for other pdf's on danskkulturarv.dk as well - you just need to tell the url the name of the pdf + if you want to create a postcard or a poster
 * danskkulturarv.dk/wp-content/plugins/wpdkaprogramlistings/image-print/?pdf=**x**?type=**y**
