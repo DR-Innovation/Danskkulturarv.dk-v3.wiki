@@ -59,3 +59,12 @@ There are several plugins to be installed with Danskkulturarv.dk-v3. All these a
 * Collections allow you to collect objects into a collection. When an object is in a collection it will show the other objects from the current collection on the object page.
 * A collection is created by searching for an object and then click at the top of the object, where there is a '+', on the search page. A modal is revealed and it is now possible to add the current object to an existing collection or to a new one.
 * By creating collections it is also possible for the user to search for collections.
+
+## Programguides (WPDKAprogramlistings)
+* Allows you to search for old programguides and design posters/postcards that can be saved as png/pdf.
+* **API** 
+  * Can be used for other pdf's on danskkulturarv.dk as well - you just need to tell the url the name of the pdf + if you want to create a postcard or a poster
+  * danskkulturarv.dk/wp-content/plugins/wpdkaprogramlistings/image-print/?pdf=**x**?type=**y**
+    * Where **x** = http://files.danskkulturarv.dk/**x**.pdf and
+    * **y** = postcard or poster
+    * e.g. danskkulturarv.dk/wp-content/plugins/wpdkaprogramlistings/image-print/?pdf=A-1956-04-08-P-0471&type=card
