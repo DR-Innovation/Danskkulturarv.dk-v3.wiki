@@ -66,6 +66,6 @@ There are several plugins to be installed with Danskkulturarv.dk-v3. All these a
 **API** 
 * Can be used for other pdf's on danskkulturarv.dk as well - you just need to tell the url the name of the pdf + if you want to create a postcard or a poster
 * danskkulturarv.dk/wp-content/plugins/wpdkaprogramlistings/image-print/?pdf=**x**?type=**y**
-  * Where **x** = http://files.danskkulturarv.dk/**x**.pdf and
-  * **y** = postcard or poster
+  * Where **x** == http://files.danskkulturarv.dk/x.pdf and
+  * **y** == postcard or poster
   * e.g. danskkulturarv.dk/wp-content/plugins/wpdkaprogramlistings/image-print/?pdf=A-1956-04-08-P-0471&type=card
