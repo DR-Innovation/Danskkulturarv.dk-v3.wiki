@@ -45,6 +45,8 @@ This should be enough to get the basic DKA WordPress site up-and-running.
 2. Open Screen Settings in the upper right corner and enable "Custom Fields"
 3. In the "Custom Fields" metabox, add a key named "chaos_organization"
 4. For this key, the value should correspond to the organization found in the CHAOS object metadata. For our "DR" page it is "DR", but the page name and organization name is not necessarily the same.
+
+
 > Note that a page can be mapped to several organizations; simply add more custom fields.
 > The page will now represent the specified CHAOS organizations, such that instead of the default root chosen for CHAOS object pages, pages for CHAOS objects with organization "DR" will now have the "DR" page as root.
 > Additionally, created mappings will be present in the "Advanced search filter", such that it is possible to find CHAOS objects with given organizations.
