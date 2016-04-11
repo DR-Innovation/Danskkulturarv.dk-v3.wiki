@@ -18,13 +18,13 @@ The website is a WordPress blog, we've added a couple of plugins, each with thei
 6. Create a new page named ex. "CHAOS Search Results" and make sure that it gets a nice slug, such as "find". This page will now automatically show search results for a query. (You might have to do step 8 first if trying to create a page returns an error. Just leave the fields for "Page for search results" and "Page for objects" empty and change them after completing step 6+7).
 7. Create a new page named ex. "Default organization" and make sure that it gets a nice slug, such as "indhold". This page will act as a default root for all CHAOS object pages.
 8. Navigate to the "Settings > CHAOS" to enter the options applicable:
-  * Service Path: http://api.danskkulturarv.dk/
-  * Client GUID: Generate a UUID (ex: 49e6c39f-35cc-4a22-b483-e2a7466b214d)
-  * Access Point GUID: C4C2B8DA-A980-11E1-814B-02CEA2621172 (for DKA material)
+  * Service Path: `http://api.danskkulturarv.dk/`
+  * Client GUID: Generate a UUID (you can use unix command: `uuid`)
+  * Access Point GUID: `C4C2B8DA-A980-11E1-814B-02CEA2621172` (for DKA material)
   * E-mail and password for authentication: You should have received these
   * Page for search results: Select the page you created in 6.
-  * Results per page: 20
-  * JW Player API key: 9r2/s+Ej3IDVCn6ptHGTb4DQnL7vdqeEkwEWEE5ogw==
+  * Results per page: `20`
+  * JW Player API key: `9r2/s+Ej3IDVCn6ptHGTb4DQnL7vdqeEkwEWEE5ogw==`
   * Page for objects with an unknown organization: Select the page you created in 7.
 9. Navigate to the "Settings > Google Analyticator" to enter the options applicable:
   * Click the "Continue Without Authentication" button.
