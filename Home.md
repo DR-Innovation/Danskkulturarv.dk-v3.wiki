@@ -11,10 +11,11 @@ The website is a WordPress blog, we've added a couple of plugins, each with thei
 
 1. Initially you have to clone the repository onto your development machine or server.
 ```git clone --recursive https://github.com/DR-Innovation/Danskkulturarv.dk-v3.git```
-2. Configure your web server (typically Apache) and database (typically MySQL) as you would for any other WordPress site. If using Apache, rewrite_module should be enabled. Note that the wpdkaprogramlistings plugin requires ghostscript, imagemagick and more installed on your server. See the the readme inside the plugin for details.
-3. Go to \<repository path\>/Danskkulturarv.dk-v3 and follow the WordPress installation guide
-4. When installed and logged in, enable these plugins in sequence: `WordPress Chaos Client`, `WordPress Chaos Search`, `WordPress DKA`. If some messages pop up, do what they say.
-5. Activate the _Dansk Kulturarv_ theme.
+1. Clone [git@github.com:CHAOS-Community/CHAOS.Portal.Client-PHP.git](https://github.com/CHAOS-Community/CHAOS.Portal.Client-PHP) to ```Danskkulturarv.dk-v3/wp-content/plugins/wpchaosclient/lib/chaos-client```
+. Configure your web server (typically Apache) and database (typically MySQL) as you would for any other WordPress site. If using Apache, rewrite_module should be enabled. Note that the wpdkaprogramlistings plugin requires ghostscript, imagemagick and more installed on your server. See the the readme inside the plugin for details.
+l. Go to \<repository path\>/Danskkulturarv.dk-v3 and follow the WordPress installation guide
+1. When installed and logged in, enable these plugins in sequence: `WordPress Chaos Client`, `WordPress Chaos Search`, `WordPress DKA`. If some messages pop up, do what they say.
+1. Activate the _Dansk Kulturarv_ theme.
 6. Create a new page named ex. "CHAOS Search Results" and make sure that it gets a nice slug, such as "find". This page will now automatically show search results for a query. (You might have to do step 8 first if trying to create a page returns an error. Just leave the fields for "Page for search results" and "Page for objects" empty and change them after completing step 6+7).
 7. Create a new page named ex. "Default organization" and make sure that it gets a nice slug, such as "indhold". This page will act as a default root for all CHAOS object pages.
 8. Navigate to the "Settings > CHAOS" to enter the options applicable:
